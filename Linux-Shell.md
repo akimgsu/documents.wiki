@@ -1,14 +1,14 @@
 ## overview
-- Shell is command interpreter.
+Shell is command interpreter.
 
 ### Kinds of shell
 Bourne Shell(sh), C Shell(csh, tcsh), Korn Shell(ksh) Unix Shell, Bourne-again shell(bash) 
 
 ### Directory
 - Cat /etc/shells, echo $SHELL 
-- Change Shell:  chsh woo; /bin/sh; grep woo /etc/passwd
+- Change Shell: chsh woo; /bin/sh; grep woo /etc/passwd
 
-## SValuable
+## Valuable
 - lname=lee; echo $lname
 - set | grep lname; unset lname
 
@@ -18,9 +18,9 @@ Bourne Shell(sh), C Shell(csh, tcsh), Korn Shell(ksh) Unix Shell, Bourne-again s
 
 ## Rules
 - metacharacters echo *, echo a*, echo ???, touch myfile{1..3}, %, $, (), [] etc
-- Quoting Rull : put metacharactes to normal character
-- back slash(\) turn metacharacter to just character 
-- single quote('') remove metacharacter echo "Today is $(date)" 
+- Quoting Rule : put metacharactes to normal character
+- back slash(\) : turn metacharacter to just character 
+- single quote('') remove metacharacter echo 'Today is $(date)' 
 - double quote("") remove metacharacter except $, () : echo "Today is $(date)" 
 - backtick: echo report-`date` , date +%Y%m%d
 
@@ -31,5 +31,47 @@ Bourne Shell(sh), C Shell(csh, tcsh), Korn Shell(ksh) Unix Shell, Bourne-again s
 - alias la='ls -A'
 - alias ll='ls -alF'
 - alias rm='rm -i'
-- prompt: -echo $PS1 : PS1=. \h(host)\u(user)\w(working directory)\W(working directory reletive) \d(date) \t(time) 
-- PS1 and alias should be saved in .bashrc 
+- prompt: echo $PS1 : PS1=. \h(host)\u(user)\w(working directory)\W(working directory relative) \d(date) \t(time) 
+- PS1 and alias should be saved in .bashrc
+
+## Redirection
+- echo "This is a sample mail. bye" > message.txt
+- STDIN:  0< , << : mailx -s "Sample Mail" akim92@gsu.edu 0< message.txt 
+- STDOUT: 1> , >> : double means add exist one. : date 1> data.out; date >> date.out
+- STDERR: 2> , >> : ls file10001 2> /dev/null(trash) 
+
+## Pipeline
+- ls –l | wc –l 
+ 
+## Script & program
+collection of Linux command with permission
+-- Chmod +x *.sh df –h checking using disk. 
+#! /bin/bash :hash bang sub shell name 
+- understanding sub shell concept 
+mkdir bin; cd bin; PATH=$PATH:~/bin
+
+```
+cat > varUsage.sh
+#! /bin/bash
+#: Author : woo
+echo "[ /var Directory ]"
+echo "=========="
+echo =%Y-%m-%d
+echo "=========="
+du -sh /var 2> /dev/null
+echo
+```
+
+chmod +x varUsage.sh
+- PATH=$PATH:/home/... Adding other path   
+ 
+## Positional Parameters
+tsst.sh file1 file2... => $0   $1 $2 …. ${10} 
+- number of arguments in $# 
+- list of all parameters in $@, $* 
+
+## Special shell variables 
+ps -f
+- login shell PID: $$ 
+- working directory $PWD 
+- parent process ID $PPID 
