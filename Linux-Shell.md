@@ -75,3 +75,23 @@ ps -f
 - login shell PID: $$ 
 - working directory $PWD 
 - parent process ID $PPID 
+
+## Wildcard
+- ?:  ls file? ex) file1, file2
+- *:  ls file* ex) every file
+- [..]: ls file[1-3] character class 
+- {} mkdir dir{1,2,3}, mkdir dir{1-10}, mkdir -p test/{dev/qa,prod} 
+
+## Multi Commands
+- date; who
+- date && who condition commands
+- date || who 
+
+## File 
+- file /tmp/anaconda.log A
+- file /bin/ls
+- cat -n (line) filename filename2
+- more filename : <space> next page <enter> next line <q> quit <b> back
+- less -N filename
+- head -n filename
+- tail -n -f(follow) 
