@@ -34,12 +34,15 @@
 | 6   | read write          |
 | 7   | all                 |
 
+
 | Class      | Description |
 | ----------- | ----------- |
 | u   | User       |
 | g   | Group        |
 | o   | Other       |
 | a   | All        |
+
+
 ex: chmod a+x script.sh; chmod -R go-wx my_dir; chmod u=rw, go=r file.txt
 
 | Operator      | Description |
@@ -47,6 +50,8 @@ ex: chmod a+x script.sh; chmod -R go-wx my_dir; chmod u=rw, go=r file.txt
 | +   | Add the specified modes |
 | -   | Remove the specified modes        |
 | =   | The specified modes are made the exact modes for the specified classes |
+
+
 ex: chmod a+x script.sh; chmod -R go-wx my_dir; chmod u=rw, go=r file.txt
 
 - Thu umask:  Default permissions for files is 666; directories are 777.
