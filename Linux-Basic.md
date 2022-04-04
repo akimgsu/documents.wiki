@@ -15,10 +15,42 @@
 - grep: Utility that finds pattern matches, powerful when combined with regular expressions 
 - File management: Standard file/directory management utilities, including: touch/ls/mv/cp/ rm/rename/mkdir/rmdir/
 
+
+
+
 ## Permissions & Links
 - Hard/ Soft File Links
+* * ln  [original filename] [link name] 
+* * ln  -s [original filename] [link name] 
 - Linux Permissions
-- Thu umask
+
+| Octal       | Description |
+| ----------- | ----------- |
+| 0   | none                |    
+| 1   | execute             |
+| 2   | write               |
+| 3   | write execute       |
+| 4   | read                |
+| 5   | read execute        |
+| 6   | read write          |
+| 7   | all                 |
+
+| Class      | Description |
+| ----------- | ----------- |
+| u   | User       |
+| g   | Group        |
+| o   | Other       |
+| a   | All        |
+ex: chmod a+x script.sh; chmod -R go-wx my_dir; chmod u=rw, go=r file.txt
+
+| Operator      | Description |
+| ----------- | ----------- |
+| +   | Add the specified modes |
+| -   | Remove the specified modes        |
+| =   | The specified modes are made the exact modes for the specified classes |
+ex: chmod a+x script.sh; chmod -R go-wx my_dir; chmod u=rw, go=r file.txt
+
+- Thu umask:  Default permissions for files is 666; directories are 777.
 
 ## File Structure
 
