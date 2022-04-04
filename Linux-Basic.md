@@ -1,3 +1,25 @@
+## Accessing
+- Console
+- su: Allow a user to become another user
+- sudo: Allows a user to become another user, and execute commands as another user
+- ssh: The ssh suite of commands allows secure remote logins, remote command execution, connection tunneling, and file
+* scp, sftp 
+
+## Documentation
+- man: uses vim keybindings
+- info: use emacs keybindings and default GNU
+- /usr/share/doc
+
+## Manipulating Text Files
+- I/O Redirection: Linux’s superpower, chain commands, send output to where you want, create text files
+- grep: Utility that finds pattern matches, powerful when combined with regular expressions 
+- File management: Standard file/directory management utilities, including: touch/ls/mv/cp/ rm/rename/mkdir/rmdir/
+
+## Permissions & Links
+- Hard/ Soft File Links
+- Linux Permissions
+- Thu umask
+
 ## File Structure
 
 - /bin, /usr/bin, /usr/local/bin: basic linux command
