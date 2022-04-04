@@ -1,8 +1,9 @@
 ## Accessing
-- Console
-- su: Allow a user to become another user
-- sudo: Allows a user to become another user, and execute commands as another user
-- ssh: The ssh suite of commands allows secure remote logins, remote command execution, connection tunneling, and file
+* whoami ; groups ; id ; sudo -i; sudo -i passwd root; su -c 'echo $PATH'; su - -c 'echo $PATH' 
+* su: Allow a user to become another user
+* sudo: Allows a user to become another user, and execute commands as another user
+* ssh: The ssh suite of commands allows secure remote logins, remote command execution, connection tunneling, and file
+* ssh-keygen; ssh-copy-id <SECOND_PUBLIC_IP_ADDRESS>; ssh cloud_user@<SECOND_PUBLIC_IP_ADDRESS>; exit; eval $(ssh-agent -s); ssh-add;
 * scp, sftp 
 
 ## Documentation
@@ -14,8 +15,6 @@
 - I/O Redirection: Linux’s superpower, chain commands, send output to where you want, create text files
 - grep: Utility that finds pattern matches, powerful when combined with regular expressions 
 - File management: Standard file/directory management utilities, including: touch/ls/mv/cp/ rm/rename/mkdir/rmdir/
-
-
 
 
 ## Permissions & Links
