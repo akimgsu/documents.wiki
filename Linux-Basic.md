@@ -56,6 +56,11 @@ ex: chmod a+x script.sh; chmod -R go-wx my_dir; chmod u=rw, go=r file.txt
 
 - Thu umask:  Default permissions for files is 666; directories are 777.
 
+## Archive & compress File
+* tar, star: Archiving is the process of collecting and storing one or more files/directories in a single file.
+ex: tar cvfz test/test.tar.gz objects files
+* gzip 
+
 ## File Structure
 
 - /bin, /usr/bin, /usr/local/bin: basic linux command
