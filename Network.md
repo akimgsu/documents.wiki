@@ -34,7 +34,16 @@
 * Private IP & Public IP: Hosts in the internal network are assigned private IP and communicate with the external network by changing to a public IP.
 * Using NAT(Network Address Translation) table
 
+### IPv4 Protocol
  
+<img width="1017" alt="Screen Shot 2022-11-30 at 2 41 07 PM" src="https://user-images.githubusercontent.com/46454047/204892930-4fc3420d-1251-43b8-9615-71ae32672dd9.png">
+
+### ICMP (Internet Control Message Protocol)
+* [Type 1 byte][Code 1 byte][Checksum 2 bytes]
+* Type 0: Echo Reply, 8: Echo, 3: Destination Unreachable, 5: Redirect, 11: Time Ecceded
+
+### Routing table
+* netstat -r
 
 
 
