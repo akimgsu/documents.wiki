@@ -38,9 +38,13 @@
  
 <img width="1017" alt="Screen Shot 2022-11-30 at 2 41 07 PM" src="https://user-images.githubusercontent.com/46454047/204892930-4fc3420d-1251-43b8-9615-71ae32672dd9.png">
 
+### ARP (Address Resolution Protocol)
+<img width="1462" alt="Screen Shot 2022-11-30 at 4 21 05 PM" src="https://user-images.githubusercontent.com/46454047/204910665-3bd3e643-ec52-43f8-97af-ecc767174eaf.png">
+
+
 ### ICMP (Internet Control Message Protocol)
 * [Type 1 byte][Code 1 byte][Checksum 2 bytes]
-* Type 0: Echo Reply, 8: Echo, 3: Destination Unreachable, 5: Redirect, 11: Time Ecceded
+* Type 0: Echo Reply, 8: Echo, 3: Destination Unreachable, 5: Redirect, 11: Time Exceeded
 
 ### Routing table
 * netstat -r
