@@ -1,0 +1,42 @@
+# Overview
+* category - size: LAN, WAN, PAN(Personal Area Network), MAN
+* category - structure: Star, Mash, Bus, Tree, Ring, Hybrid
+* Category - communication way: Unicast, Multicast, Broadcast
+* Protocol OSI model
+
+<img width="467" alt="Screen Shot 2022-11-30 at 2 02 08 PM" src="https://user-images.githubusercontent.com/46454047/204885762-627e51bd-4028-4543-9f0b-fda872659a1a.png">
+
+# Network Model
+* Protocol method: Encapsulation(High to Low), Decapsulation(Low to High)
+* Structure: [header][payload][footer]
+* OSI 7 Layers
+
+## 2 Layer
+### MAC address or NIC(Network Interface Card)
+* 16 hexadecimal like AA:BB:CC:DD:EE:FF
+* 3bites are company name others are unique# by the company
+
+### Ethernet: 2 layer protocol
+* 14 bites: [destination address][source address][2bytes, IPv4, ARP]
+
+## 3 Layer
+* IP address - IPv4
+
+### Kind of IP addresses
+|Name| Describes|
+| -- | -- |
+| Network ID | Smallest IP address in network band |
+| Broadcast Address | Biggest IP address in network band |
+| Gateway Address | Smallest IP address + 1 or biggest IP address - 1 in network band |
+
+* History : Class IP address --> Classless --> Private and Public --> IPv6
+* Special IP: Newwork ID, Broadcast address
+* Private IP & Public IP: Hosts in the internal network are assigned private IP and communicate with the external network by changing to a public IP.
+* Using NAT(Network Address Translation) table
+
+ 
+
+
+
+
+
