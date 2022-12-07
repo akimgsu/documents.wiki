@@ -48,6 +48,19 @@
 
 ### Routing table
 * netstat -r
+* netstat -ano (check connection)
+
+### UDP
+<img width="1142" alt="Screen Shot 2022-12-07 at 2 14 58 PM" src="https://user-images.githubusercontent.com/46454047/206274684-bcd2bd58-c2b7-4051-83b7-c6104f9551ae.png">
+* Programs: DNS server, TFTP, RIP protocol(Route to Route)
+
+### TCP
+<img width="1093" alt="Screen Shot 2022-12-07 at 2 30 46 PM" src="https://user-images.githubusercontent.com/46454047/206277700-05a82a2b-663b-412d-a5f9-6fb4d57e06f3.png">
+
+* TCP flags: C,E(ENC-Echo),U(urgent),A(Acknowledgment),P(Push),R(Reset),S(Syn),F(Fin)
+* 3Way Handshake
+<img width="948" alt="Screen Shot 2022-12-07 at 2 48 50 PM" src="https://user-images.githubusercontent.com/46454047/206281176-cea1d85e-f340-45cd-a8eb-c1a5d69f9068.png">
+
 
 
 
