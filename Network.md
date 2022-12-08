@@ -61,6 +61,9 @@
 * 3Way Handshake
 <img width="948" alt="Screen Shot 2022-12-07 at 2 48 50 PM" src="https://user-images.githubusercontent.com/46454047/206281176-cea1d85e-f340-45cd-a8eb-c1a5d69f9068.png">
 
+### NAT(Network Address Translation)
+* Port-forwarding
+
 
 
 
