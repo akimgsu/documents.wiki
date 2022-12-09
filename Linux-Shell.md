@@ -44,9 +44,15 @@ Bourne Shell(sh), C Shell(csh, tcsh), Korn Shell(ksh) Unix Shell, Bourne-again s
 - ls –l | wc –l 
  
 ## Script & program
-collection of Linux command with permission
--- Chmod +x *.sh df –h checking using disk. 
-#! /bin/bash :hash bang sub shell name 
+* collection of Linux command with permission ex) Chmod +x *.sh 
+
+```
+# :comment
+#! /bin/bash :hash bang sub shell name
+/bin/bash :subshell
+df –h /:checking root disk. 
+exit :done subshell
+``` 
 - understanding sub shell concept 
 mkdir bin; cd bin; PATH=$PATH:~/bin
 
@@ -64,17 +70,51 @@ echo
 
 chmod +x varUsage.sh
 - PATH=$PATH:/home/... Adding other path   
- 
+
+
 ## Positional Parameters
 tsst.sh file1 file2... => $0   $1 $2 …. ${10} 
 - number of arguments in $# 
 - list of all parameters in $@, $* 
+
+```
+cat > parameter2.sh
+#!/bin/bash
+# Usage : parameter2.sh directory name
+echo "[$1 Directory]"
+date +%Y-%m-%d
+du -sh $1 2> /dev/null
+echo
+exit: ctrl+d 
+```
 
 ## Special shell variables 
 ps -f
 - login shell PID: $$ 
 - working directory $PWD 
 - parent process ID $PPID 
+
+## Input & Output
+
+### echo(output)
+*echo [-n, -e] message
+
+### read(input)
+*read [-n, -t, -s] variable name
+*ex) echo -n "Your name: " ; read name
+
+### printf
+*printf format
+*ex) printf "Name: %s\tScore: %i\n" Kim 50 
+*printf "|%-10x|%-10x|%10.2f\n" ubuntu kim 10
+
+## Branching command
+### exit
+*echo $? (exit code for last command)
+### test
+### if-then
+### case
+
 
 ## Wildcard
 - ?:  ls file? ex) file1, file2
