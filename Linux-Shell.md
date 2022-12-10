@@ -110,11 +110,61 @@ ps -f
 
 ## Branching command
 ### exit
-*echo $? (exit code for last command)
-### test
-### if-then
-### case
+* echo $? (exit code for last command)
 
+### test
+* test 5 -lt 5; echo $? === [ 5 -lt 5 ]; echo $?
+* test -d /tmp; echo $?
+* let multi=5*5; echo $multi;
+
+### if-then-else-fi
+```
+cat > if.sh
+#!/bin/bash
+if test -e /etc/passwd
+then ls -l /etc/passwd
+else
+echo "/ect/passwd file does not exist"
+fi
+ctrl+d: finish
+```
+
+### case
+```
+cat > case.sh
+#!/bin/bash
+echo -n "What do you want?"
+read answer
+case $answer in
+[Yy]es) echo "System restart";;
+[Nn]o) echo "Shutdown the system";;
+*) echo "entered incorrectly";;
+esac
+```
+```
+cat > case2.sh
+cat << end
+Please choose #
+----------------------
+1 : Check disk usage
+2: Check the login user list
+----------------------------
+end
+echo -n "number : "
+read number
+case $number in
+1) df -h ;;
+2) who;;
+*) echo "Bad choice"
+   exit 1 ;;
+esac
+exit 0
+```
+
+## Looping
+### expr, let
+### while and until loop
+### for-loop
 
 ## Wildcard
 - ?:  ls file? ex) file1, file2
