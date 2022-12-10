@@ -163,8 +163,39 @@ exit 0
 
 ## Looping
 ### expr, let
+* expr from /usr/bin/expr: type expr
+```
+x=1
+x=$(expr $x + 1)
+echo $x
+```
+* let from shell builtin: type let
+```
+x=1
+let x++ or ((x=x+1))
+echo $x
+```
+
 ### while and until loop
+* while do ~ done:
+```
+num=1
+while test $num -le 5
+do
+echo num: $num
+((num++))
+done
+``` 
+* cf getend passwd [user]
+ 
+* until do ~ done:
 ### for-loop
+```
+for num in $(seq 10)
+do
+echo $num
+done
+```
 
 ## Wildcard
 - ?:  ls file? ex) file1, file2
