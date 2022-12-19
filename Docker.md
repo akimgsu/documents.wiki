@@ -101,6 +101,28 @@ done
 * docker run -v /webdata:/webdata -d --name disk df
 * docker run -d -v /webdata:/var/share/nginx/html:ro -p 80:80 nginx
 
+## Network
+### Container Network Model
+* virtual ethernet bridge : 172.17.0.0/16
+* Based on L2
+* veth(Tirtual Ethernet Device) interface
+* docker0: check ip address -> host ethernet interface: [eth0/ eno0s3...] --> docker0
+### Port forwarding
+* iptables rull -p [hostPort:containerPort], -p containerPort, -P
+* docker run --name web -d -p 80:80 nginx
+* iptables -t nat -L -n -v
+### user-defined bridge network
+* docker network create --driver bridge --subnet 192.168.100.0/24 --gateway 192.168.100.254 mynet
+* docker network ls
+* docker run -d --name web -p 80:80 nginx
+* curl localhost
+* docker run -d --name appjs --net mynet --ip 192.168.100.100 -p 8080:8080 [image]
+* curl localhost:8080
+### Network between containers
+* docker run -d --name mysql -v /dbdata:/var/lib/mysql -e MYSQL_ROOT_PASSWORD=wordpress -e MYSQL_PASSWORD=wordpress mysql
+* docker run -d --name wordpress --link mysql:mysql -e WORDPRESS_DB_PASSWORD=wordpress -p 80:80 wordpress
+
+
 
 
 
