@@ -107,8 +107,17 @@ done
 * Based on L2
 * veth(Tirtual Ethernet Device) interface
 * docker0: check ip address -> host ethernet interface: [eth0/ eno0s3...] --> docker0
+```
+ip addr
+brctl show
+docker urn --name c1 -it busybox
+docker inspect c1
+docker run --name c2 -it byshbox
+docker inspect c2
+iptables -t nat -L -v
+```
 ### Port forwarding
-* iptables rull -p [hostPort:containerPort], -p containerPort, -P
+* iptables rull -p [hostPort:containerPort], -p containerPort, -P[from dockerfile expose]
 * docker run --name web -d -p 80:80 nginx
 * iptables -t nat -L -n -v
 ### user-defined bridge network
@@ -118,9 +127,15 @@ done
 * curl localhost
 * docker run -d --name appjs --net mynet --ip 192.168.100.100 -p 8080:8080 [image]
 * curl localhost:8080
+```
+docker network create --driver bridge --subnet 192.168.100.0/24 mynet
+docker network ls
+docker run -it --name c1 --net mynet --ip 192.168.100.100 busybox
+```
 ### Network between containers
 * docker run -d --name mysql -v /dbdata:/var/lib/mysql -e MYSQL_ROOT_PASSWORD=wordpress -e MYSQL_PASSWORD=wordpress mysql
 * docker run -d --name wordpress --link mysql:mysql -e WORDPRESS_DB_PASSWORD=wordpress -p 80:80 wordpress
+
 
 
 
