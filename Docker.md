@@ -136,6 +136,9 @@ docker run -it --name c1 --net mynet --ip 192.168.100.100 busybox
 * docker run -d --name mysql -v /dbdata:/var/lib/mysql -e MYSQL_ROOT_PASSWORD=wordpress -e MYSQL_PASSWORD=wordpress mysql
 * docker run -d --name wordpress --link mysql:mysql -e WORDPRESS_DB_PASSWORD=wordpress -p 80:80 wordpress
 
+## Docker Compose
+* create a docker-compose.yml 
+
 
 
 
