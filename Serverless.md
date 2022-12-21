@@ -78,6 +78,34 @@ State: "$.detail.state"
 Create key: openssl rand -base64 172 | tr -d '\n' 
 ```
 
+### Aurora
+* Data API: Aurora Serverless V1에 지속적인 연결 대신 API를 통해 접근하는 방법
+
+### Secrets Manager vs parameter store(10000)
+* Managing secured informations (key. password ...)
+* Rotation keys
+
+## CI/CD Continuous Integration/Continuous Delivery
+### Code Services
+* Managing AWS sources, build, test, deploy
+* Automated CI/CD pipeline
+#### CodeCommit
+* Using IAM credentials
+#### CodeBuild
+* CD
+* BuildSpec.yml
+* Stage: install, pre_build, build, post_build
+* Artifact: result for next state
+#### CodeDeploy
+* In-Place, Blue/Green
+* Rollback and monitoring
+#### CodePipeline
+* Orchestration of whole processes
+#### CodeStart
+* Total Solution by template
+
+<img width="1404" alt="Screen Shot 2022-12-21 at 4 55 32 PM" src="https://user-images.githubusercontent.com/46454047/209009588-5d31a1e8-1e77-4b43-b208-7e15d35f34ef.png">
+
 
 
 
