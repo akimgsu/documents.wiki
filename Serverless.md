@@ -74,6 +74,12 @@ State: "$.detail.state"
 * Header: type & algorithm 
 * Payload: iss(Issuer), sub(Subject), exp(Expiration), iat(IssuedAt)
 * Signature: encapsulated string(secretkey)
+```
+Create key: openssl rand -base64 172 | tr -d '\n' 
+```
+
+
+
 
 
 
