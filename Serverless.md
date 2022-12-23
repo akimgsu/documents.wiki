@@ -4,6 +4,7 @@
 * Lose Coupling
 #### SQS
 * 256 kb, stored 14 days
+* FIFO Queue: MessageGroupId
 #### SNS
 * Pub/Sub messaging service
 * Support multi protocols: Email, http(s), sqs, sms, Lambda
@@ -105,6 +106,14 @@ Create key: openssl rand -base64 172 | tr -d '\n'
 * Total Solution by template
 
 <img width="1404" alt="Screen Shot 2022-12-21 at 4 55 32 PM" src="https://user-images.githubusercontent.com/46454047/209009588-5d31a1e8-1e77-4b43-b208-7e15d35f34ef.png">
+
+### Step Functions
+* Make State Machine and manage serverless work flow
+* Order(start) -> create product -> packing product -> deliver the product -> arrive(finish)
+* Max 1 year
+* Amazon States Language(ASL) Json
+* State: Succdess/Fail, Wait, Choice, Parellel, Map, Task(Lambda, SQS, SNS ....)
+* Types: Standard(1 year), Express(5 minites)
 
 
 
