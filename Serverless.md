@@ -138,3 +138,13 @@ functions:
               Action:
                 - sts:AssumeRole
 ```
+## Web socket
+* 
+```
+functions:
+  websocket-connect:
+    handler: src/lambdas/websockets/connect.handler
+    events:
+      - websocket:
+          route: $connect
+```
