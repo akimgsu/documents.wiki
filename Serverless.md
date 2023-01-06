@@ -139,7 +139,6 @@ functions:
                 - sts:AssumeRole
 ```
 ## Web socket
-* 
 ```
 functions:
   websocket-connect:
@@ -147,4 +146,18 @@ functions:
     events:
       - websocket:
           route: $connect
+```
+## Lambda hook
+* npm i --save lambda-hooks
+* https://www.npmjs.com/package/lambda-hooks
+```
+const { useHooks, logEvent, parseEvent, handleUnexpectedError } = require('lambda-hooks');
+const withHooks = useHooks({
+    before: [logEvent, parseEvent],
+    after: [],
+    onError: [handleUnexpectedError],
+});
+module.exports = {
+    withHooks,
+};
 ```
