@@ -138,6 +138,7 @@ docker run -it --name c1 --net mynet --ip 192.168.100.100 busybox
 
 ## Docker Compose
 * create a docker-compose.yml 
+* docker-compose up -d 
 
 
 
