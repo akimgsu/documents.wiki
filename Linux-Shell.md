@@ -74,8 +74,8 @@ chmod +x varUsage.sh
 
 ## Positional Parameters
 tsst.sh file1 file2... => $0   $1 $2 …. ${10} 
-- number of arguments in $# 
-- list of all parameters in $@, $* 
+- number of arguments in $\# 
+- list of all parameters in  \$\@ 
 
 ```
 cat > parameter2.sh
