@@ -1,3 +1,20 @@
+## Directory
+* /bin — Essential User Binaries 
+* /sbin — System Administration Binaries
+* /usr — User Binaries & Read-Only Data & applications 
+* /etc — Configuration Files (ASCII text)
+* /var — Variable Data Files (log, cache, main ...)
+* /tmp — Temporary Files
+* /proc — Kernel & Process Files (memory)
+* /sys - Virtual File System
+* /lib — Essential Shared Libraries
+* /root — Root Home Directory
+* /home — Home Folders
+* /boot — Static Boot Files
+* /dev — Device Files
+* /run — Application State Files
+
+
 ## Accessing
 * whoami ; groups ; id ; sudo -i; sudo -i passwd root; su -c 'echo $PATH'; su - -c 'echo $PATH' 
 * su: Allow a user to become another user
