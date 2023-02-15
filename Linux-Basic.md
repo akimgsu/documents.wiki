@@ -1,4 +1,4 @@
-## Directory
+## File System Directory
 * /bin — Essential User Binaries 
 * /sbin — System Administration Binaries
 * /usr — User Binaries & Read-Only Data & applications 
@@ -14,6 +14,10 @@
 * /dev — Device Files
 * /run — Application State Files
 
+## Conmand Lind Tips
+* history, Arrow Up & Down, ![#](history#), !!(last command)
+* ctrl+a & ctrl+e: cursor forward & backward
+ 
 
 ## Accessing
 * whoami ; groups ; id ; sudo -i; sudo -i passwd root; su -c 'echo $PATH'; su - -c 'echo $PATH' 
