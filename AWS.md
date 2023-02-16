@@ -1,5 +1,26 @@
 
-## DevOps
+# DevOps
+## AWS Security
+### NACL
+* Stateless firewall: need to control inbound & outbound both.
+* A subnet has one NACL and A NACL has multi subnet.
+* Can deny specific ip or port with "Rule#"
+### Security Group(SG)
+* Firewall service with NACL
+* Allow port
+* Instance 단위(exactly ENI)
+* Statefull
+* SG sources: IP Range(CIDR), Prefix list, Ref other Security group
+### IAM - EC2
+Authentication is the act of validating Authorization is a process of giving the user permission to access
+* AWS Configure
+* Role - temporary
+### EventBridge
+* EventBridge rule: Event Pattern & Schedule
+* AWS API Call via CloudTrail - 미리 저정된 event 이외의 상황
+
+
+ 
 ## AWS Config
 * Managing AWS resources: manage states & monitoring
 * Region: Aggregator(Crossed region)
