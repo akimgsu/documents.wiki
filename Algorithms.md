@@ -9,3 +9,9 @@
 * Binary Search: https://leetcode.com/problems/binary-search/
 * Move Zero: https://leetcode.com/problems/move-zeroes/
 
+## Dynamic Programming
+### Overview
+* Solve complex problems by breaking them down into simpler subproblems: ex) Fibonacci, 
+* Avoid solving the same subproblem multiple times, by storing the solutions to subproblems: ex) memoization
+* Topdown, Bottom up, DP (array & table) 
+
