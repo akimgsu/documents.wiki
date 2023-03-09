@@ -1,8 +1,17 @@
 # Overview
+A network is a collection of interconnected nodes or devices that are linked together to enable communication and the sharing of resources.
+
 * category - size: LAN, WAN, PAN(Personal Area Network), MAN
 * category - structure: Star, Mash, Bus, Tree, Ring, Hybrid
 * Category - communication way: Unicast, Multicast, Broadcast
-* Protocol OSI model
+
+### Network Protocol
+A network protocol is a set of rules and standards that govern the communication and exchange of data between devices on a network. 
+* Ethernet protocol (MAC address) : communication with short distance
+* ICMP, IPv4, ARP, (IP address) : communicating with long distance
+* TCP, UDP (Port#) : communicating with programs
+
+### Protocol OSI model
 
 <img width="467" alt="Screen Shot 2022-11-30 at 2 02 08 PM" src="https://user-images.githubusercontent.com/46454047/204885762-627e51bd-4028-4543-9f0b-fda872659a1a.png">
 
