@@ -9,12 +9,35 @@ Bourne Shell(sh), C Shell(csh, tcsh), Korn Shell(ksh) Unix Shell, Bourne-again s
 - Change Shell: chsh woo; /bin/sh; grep woo /etc/passwd
 
 ## Valuable
-- lname=lee; echo $lname
+- lname=lee; echo $lname or ${lname}
 - set | grep lname; unset lname
+
+### Special valuable
+- $0 : The name of the Bash script
+- $1 - $9 : name of arguments
+- $# : How many arguments were passed to the Bash script
+- #@ : All The arguments
+- $? : The exit status of the most recently run process
+- $$ : The process ID of the current script
 
 ### Environment value
 - export varName=value
 - $PATH, $HOME, $USER, $SHELL
+
+### Read
+- read var1
+- read -n3 var1
+- read -p "input data:" var1
+
+### If
+- [[ -z String]] Empty string
+- [[ -n String]] Not empty String
+- [[! EXPR ]] Not
+- [[ -e File ]] Exists
+- [[ -r File ]] Readable
+- [[ -w File ]] Writable
+- [[ -h File ]] Symlink
+### for: for do done
 
 ## Rules
 - metacharacters echo *, echo a*, echo ???, touch myfile{1..3}, %, $, (), [] etc
